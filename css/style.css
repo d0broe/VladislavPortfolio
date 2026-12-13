@@ -113,3 +113,10 @@ footer { padding: 24px 16px; text-align: center; border-top: 1px solid var(--lin
 .screens { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; align-items: start; }
 .screens.pet .shot img { max-height: 560px; width: auto; margin: 0 auto; background: none; }
 .shot figcaption { text-align: center; padding-top: 6px; }
+@media (max-width: 700px) {
+  .top { position: static; flex-direction: column; align-items: stretch; }
+  .site-title { text-align: center; }
+  .top nav { flex: none; width: 100%; justify-content: center; }
+  .top nav a { white-space: nowrap; }
+  #theme { align-self: center; }
+}

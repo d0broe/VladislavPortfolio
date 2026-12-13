@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>UX/UI | Портфолио Садовского Владислава</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600&family=Unbounded:wght@600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="site-title" href="index.html">Портфолио WD-135</a>
+      <nav>
+        <a href="index.html">Главная</a>
+        <a href="works.html">Учебные работы</a>
+        <a href="projects.html">Blender и Figma</a>
+        <a href="ux.html" aria-current="page">UX/UI</a>
+        <a href="tech.html">HTML и CSS</a>
+        <a href="reviews.html">Отзывы</a>
+      </nav>
+      <button id="theme" type="button">Сменить тему</button>
+    </header>
+    <main>
+      <h1>Принципы UX/UI</h1>
+      <div class="table-wrap">
+        <table>
+          <tr>
+            <th>Принцип</th>
+            <th>Зачем нужен</th>
+            <th>Где применён</th>
+          </tr>
+          <tr>
+            <th>Визуальная иерархия</th>
+            <td>Помогает понять, что главное.</td>
+            <td>Крупное имя в приветственном блоке, затем кнопка и разделы.</td>
+          </tr>
+          <tr>
+            <th>Контрастность</th>
+            <td>Делает текст и действия заметными.</td>
+            <td>Тёмный текст на светлом фоне, жёлтая кнопка на синем блоке.</td>
+          </tr>
+          <tr>
+            <th>Единообразие</th>
+            <td>Не заставляет заново учиться на каждой странице.</td>
+            <td>Общие шапка, подвал, карточки и кнопки.</td>
+          </tr>
+          <tr>
+            <th>Удобная навигация</th>
+            <td>Позволяет быстро найти материал.</td>
+            <td>Меню, вкладки тем, выделение текущей страницы и поиск.</td>
+          </tr>
+          <tr>
+            <th>Обратная связь</th>
+            <td>Показывает результат действия.</td>
+            <td>Сообщения формы, счётчик найденных работ.</td>
+          </tr>
+          <tr>
+            <th>Адаптивность</th>
+            <td>Сайт удобен на телефоне.</td>
+            <td>Карточки встают в столбец, таблицы прокручиваются внутри блока.</td>
+          </tr>
+          <tr>
+            <th>Группировка</th>
+            <td>Связанное читается вместе.</td>
+            <td>Работы собраны по пяти темам и раскрываются по одной.</td>
+          </tr>
+        </table>
+      </div>
+      <h2>Примеры из прототипов</h2>
+      <div class="screens">
+        <figure class="shot">
+          <img
+            src="images/figma-pet-1.webp"
+            alt="Группировка: кнопки и данные каждого питомца собраны в отдельную карточку"
+            loading="lazy"
+          />
+          <figcaption>Группировка: кнопки и данные каждого питомца собраны в отдельную карточку</figcaption>
+        </figure>
+        <figure class="shot">
+          <img
+            src="images/figma-book-1.webp"
+            alt="Иерархия и контраст: крупный заголовок и жёлтая кнопка выделяются первыми"
+            loading="lazy"
+          />
+          <figcaption>Иерархия и контраст: крупный заголовок и жёлтая кнопка выделяются первыми</figcaption>
+        </figure>
+        <figure class="shot">
+          <img
+            src="images/figma-music-1.webp"
+            alt="Единообразие: меню и плеер остаются на своих местах, карточки одного вида"
+            loading="lazy"
+          />
+          <figcaption>Единообразие: меню и плеер остаются на своих местах, карточки одного вида</figcaption>
+        </figure>
+      </div>
+    </main>
+    <footer>
+      <p>Садовский Владислав, группа WD-135</p>
+      <p>2026. Учебный проект.</p>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
+</html>

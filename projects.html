@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Blender и Figma | Портфолио Садовского Владислава</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600&family=Unbounded:wght@600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="site-title" href="index.html">Портфолио WD-135</a>
+      <nav>
+        <a href="index.html">Главная</a>
+        <a href="works.html">Учебные работы</a>
+        <a href="projects.html" aria-current="page">Blender и Figma</a>
+        <a href="ux.html">UX/UI</a>
+        <a href="tech.html">HTML и CSS</a>
+        <a href="reviews.html">Отзывы</a>
+      </nav>
+      <button id="theme" type="button">Сменить тему</button>
+    </header>
+    <main>
+      <h1>Blender и Figma</h1>
+      <h2>Работа в Blender</h2>
+      <article class="project">
+        <h3>Игра с огнём</h3>
+        <p>
+          Огромное костяное существо с золотыми рогами тянется к горящей планете, на которой стоят маленькие
+          здания.
+        </p>
+        <div class="final">
+          <figure class="shot">
+            <img src="images/igra-s-ognem-final.webp" alt="Финальная работа" loading="lazy" />
+            <figcaption>Финальная работа</figcaption>
+          </figure>
+        </div>
+        <h4>Особенность модели</h4>
+        <p>
+          Монстр не является одной цельной моделью: он собран из отдельных частей, расставленных под
+          конкретную камеру. Поэтому образ складывается только с этого ракурса.
+        </p>
+        <h4>Инструменты и элементы</h4>
+        <p>
+          Blender: полигональное моделирование, материалы, освещение и рендер. Photoshop: фон, рисование
+          деталей и цветокоррекция.
+        </p>
+        <button id="toggle-steps" type="button" aria-expanded="false" aria-controls="steps">
+          Показать этапы создания
+        </button>
+        <div id="steps" hidden>
+          <div class="compare">
+            <section>
+              <figure class="shot">
+                <img src="images/igra-s-ognem-render.webp" alt="1. Рендер в Blender" loading="lazy" />
+                <figcaption>1. Рендер в Blender</figcaption>
+              </figure>
+              <p>
+                Смоделировал существо и планету, настроил материалы и свет. Существо собрано по частям под вид
+                из камеры.
+              </p>
+            </section>
+            <section>
+              <figure class="shot">
+                <img src="images/igra-s-ognem-background.webp" alt="2. Космос и атмосфера" loading="lazy" />
+                <figcaption>2. Космос и атмосфера</figcaption>
+              </figure>
+              <p>В Photoshop добавил звёздный фон и свечение атмосферы вокруг планеты.</p>
+            </section>
+            <section>
+              <figure class="shot">
+                <img src="images/igra-s-ognem-details.webp" alt="3. Рисование деталей" loading="lazy" />
+                <figcaption>3. Рисование деталей</figcaption>
+              </figure>
+              <p>Дорисовал огонь у зданий, блики, светящийся шар и молнии.</p>
+            </section>
+            <section>
+              <figure class="shot">
+                <img src="images/igra-s-ognem-final.webp" alt="4. Финальная цветокоррекция" loading="lazy" />
+                <figcaption>4. Финальная цветокоррекция</figcaption>
+              </figure>
+              <p>Настроил цвета, добавил зерно и подпись. Это готовая работа.</p>
+            </section>
+          </div>
+        </div>
+      </article>
+      <h2>Прототипы в Figma</h2><p>Все скриншоты сделаны в режиме Fill screen, чтобы страница была видна полностью, поэтому они могут выглядеть странно.</p>
+      <article class="project">
+        <h3>Pet Adoption App</h3>
+        <p>
+          Мобильное приложение приюта: можно выбрать питомца, посмотреть его профиль и оставить заявку на
+          усыновление. Показаны не все страницы прототипа.
+        </p>
+        <div class="screens pet">
+          <figure class="shot">
+            <img src="images/figma-pet-1.webp" alt="Главная с фильтром животных" loading="lazy" />
+            <figcaption>Главная с фильтром животных</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="images/figma-pet-2.webp" alt="Профиль питомца" loading="lazy" />
+            <figcaption>Профиль питомца</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="images/figma-pet-3.webp" alt="Форма усыновления" loading="lazy" />
+            <figcaption>Форма усыновления</figcaption>
+          </figure>
+        </div>
+        <p>
+          <a
+            class="btn"
+            href="https://www.figma.com/proto/4OHbI9tFoyYMcwVXAMRAMX/Hi-Fi-Screens-%E2%80%93-Pet-Adoption-App?node-id=2032-93&amp;p=f&amp;viewport=25%2C127%2C0.25&amp;t=L4LuDWfq9Q9GsPcp-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;starting-point-node-id=2032%3A93&amp;page-id=2032%3A92"
+            target="_blank"
+            rel="noopener"
+          >
+            Открыть прототип
+          </a>
+        </p>
+      </article>
+      <article class="project">
+        <h3>BookLibrary</h3>
+        <p>Сайт электронной библиотеки: поиск книг, страница книги с отзывами и личная библиотека.</p>
+        <div class="screens book">
+          <figure class="shot">
+            <img src="images/figma-book-1.webp" alt="Главная страница" loading="lazy" />
+            <figcaption>Главная страница</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="images/figma-book-2.webp" alt="Страница книги" loading="lazy" />
+            <figcaption>Страница книги</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="images/figma-book-3.webp" alt="Моя библиотека" loading="lazy" />
+            <figcaption>Моя библиотека</figcaption>
+          </figure>
+        </div>
+        <p>
+          <a
+            class="btn"
+            href="https://www.figma.com/proto/R97uPNw1q3EqF5hmrJ4pja/eBook_Public_Library_Vladislav?node-id=11-10&amp;viewport=186%2C255%2C0.21&amp;t=JR8PGTmYtm9S1h5X-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;starting-point-node-id=11%3A10&amp;page-id=0%3A1&amp;show-proto-sidebar=1"
+            target="_blank"
+            rel="noopener"
+          >
+            Открыть прототип
+          </a>
+        </p>
+      </article>
+      <article class="project">
+        <h3>MusicLibrary</h3>
+        <p>Музыкальный сервис: новинки, поиск по жанрам, плейлисты и панель плеера. Показаны не все страницы прототипа.</p>
+        <div class="screens music">
+          <figure class="shot">
+            <img src="images/figma-music-1.webp" alt="Главная" loading="lazy" />
+            <figcaption>Главная</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="images/figma-music-2.webp" alt="Поиск по жанрам" loading="lazy" />
+            <figcaption>Поиск по жанрам</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="images/figma-music-3.webp" alt="Плейлист" loading="lazy" />
+            <figcaption>Плейлист</figcaption>
+          </figure>
+        </div>
+        <p>
+          <a
+            class="btn"
+            href="https://www.figma.com/proto/PDEkwXGoISUs9mjzo0sMQa/MusicLibrary?node-id=4-6&amp;p=f&amp;viewport=184%2C311%2C0.13&amp;t=2lNde0ZhacSd7PGW-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;starting-point-node-id=4%3A6&amp;page-id=0%3A1"
+            target="_blank"
+            rel="noopener"
+          >
+            Открыть прототип
+          </a>
+        </p>
+      </article>
+    </main>
+    <footer>
+      <p>Садовский Владислав, группа WD-135</p>
+      <p>2026. Учебный проект.</p>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
+</html>

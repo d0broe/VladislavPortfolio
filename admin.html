@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Управление отзывами | Портфолио Садовского Владислава</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600&family=Unbounded:wght@600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="site-title" href="index.html">Портфолио WD-135</a>
+      <nav>
+        <a href="index.html">Главная</a>
+        <a href="works.html">Учебные работы</a>
+        <a href="projects.html">Blender и Figma</a>
+        <a href="ux.html">UX/UI</a>
+        <a href="tech.html">HTML и CSS</a>
+        <a href="reviews.html">Отзывы</a>
+      </nav>
+      <button id="theme" type="button">Сменить тему</button>
+    </header>
+    <main>
+      <h1>Управление отзывами</h1>
+      <form id="login">
+        <label>
+          Email
+          <input name="email" type="email" required />
+        </label>
+        <label>
+          Пароль
+          <input name="password" type="password" required />
+        </label>
+        <button class="btn">Войти</button>
+      </form>
+      <div id="panel" hidden>
+        <form id="form">
+          <h2 id="mode">Новая запись</h2>
+          <label>
+            Имя *
+            <input name="name" required minlength="2" maxlength="50" />
+          </label>
+          <label>
+            Email
+            <input name="email" type="email" maxlength="80" />
+          </label>
+          <label>
+            Тема *
+            <select name="topic" required>
+              <option value="">Выберите</option>
+              <option>Учебные работы</option>
+              <option>Дизайн сайта</option>
+              <option>Вопрос автору</option>
+            </select>
+          </label>
+          <label>
+            Оценка *
+            <input name="rating" type="number" min="1" max="5" required />
+          </label>
+          <label>
+            Сообщение *
+            <textarea name="message" required minlength="5" maxlength="500"></textarea>
+          </label>
+          <button class="btn">Сохранить запись</button>
+          <button type="reset">Отменить</button>
+        </form>
+        <button id="out" type="button">Выйти</button>
+        <div id="list" class="grid"></div>
+      </div>
+      <p id="status" role="status"></p>
+    </main>
+    <footer>
+      <p>Садовский Владислав, группа WD-135</p>
+      <p>2026. Учебный проект.</p>
+    </footer>
+    <script src="js/main.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/db.js"></script>
+    <script src="js/admin.js"></script>
+  </body>
+</html>

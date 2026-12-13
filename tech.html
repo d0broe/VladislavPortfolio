@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HTML и CSS | Портфолио Садовского Владислава</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600&family=Unbounded:wght@600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="site-title" href="index.html">Портфолио WD-135</a>
+      <nav>
+        <a href="index.html">Главная</a>
+        <a href="works.html">Учебные работы</a>
+        <a href="projects.html">Blender и Figma</a>
+        <a href="ux.html">UX/UI</a>
+        <a href="tech.html" aria-current="page">HTML и CSS</a>
+        <a href="reviews.html">Отзывы</a>
+      </nav>
+      <button id="theme" type="button">Сменить тему</button>
+    </header>
+    <main>
+      <h1>Технологии сайта</h1>
+      <h2>HTML-элементы</h2>
+      <div class="table-wrap">
+        <table>
+          <tr>
+            <th>Название</th>
+            <th>Назначение</th>
+            <th>Пример на сайте</th>
+          </tr>
+          <tr>
+            <td><code>header</code></td>
+            <td>Шапка страницы</td>
+            <td><code>&lt;header class="top"&gt;</code></td>
+          </tr>
+          <tr>
+            <td><code>nav</code></td>
+            <td>Меню</td>
+            <td><code>&lt;nav class="tabs"&gt;</code></td>
+          </tr>
+          <tr>
+            <td><code>main</code></td>
+            <td>Основное содержимое</td>
+            <td><code>&lt;main&gt;</code></td>
+          </tr>
+          <tr>
+            <td><code>section</code></td>
+            <td>Смысловой блок</td>
+            <td><code>&lt;section class="hero"&gt;</code></td>
+          </tr>
+          <tr>
+            <td><code>article</code></td>
+            <td>Самостоятельная карточка</td>
+            <td><code>&lt;article class="card"&gt;</code></td>
+          </tr>
+          <tr>
+            <td><code>footer</code></td>
+            <td>Подвал</td>
+            <td><code>&lt;footer&gt;</code></td>
+          </tr>
+          <tr>
+            <td><code>details</code></td>
+            <td>Раскрывающаяся работа</td>
+            <td><code>&lt;details class="work"&gt;</code></td>
+          </tr>
+          <tr>
+            <td><code>summary</code></td>
+            <td>Заголовок раскрытия</td>
+            <td><code>&lt;summary&gt;</code></td>
+          </tr>
+          <tr>
+            <td><code>table</code></td>
+            <td>Таблица данных</td>
+            <td><code>&lt;table&gt;</code></td>
+          </tr>
+          <tr>
+            <td><code>form</code></td>
+            <td>Форма отзыва</td>
+            <td><code>&lt;form id="form"&gt;</code></td>
+          </tr>
+          <tr>
+            <td><code>input</code></td>
+            <td>Поле ввода</td>
+            <td><code>&lt;input required&gt;</code></td>
+          </tr>
+          <tr>
+            <td><code>dialog</code></td>
+            <td>Окно с увеличенной картинкой</td>
+            <td><code>&lt;dialog&gt;</code></td>
+          </tr>
+        </table>
+      </div>
+      <h2>CSS-свойства</h2>
+      <div class="table-wrap">
+        <table>
+          <tr>
+            <th>Название</th>
+            <th>Назначение</th>
+            <th>Пример на сайте</th>
+          </tr>
+          <tr>
+            <td><code>display</code></td>
+            <td>Тип раскладки</td>
+            <td><code>display: grid</code></td>
+          </tr>
+          <tr>
+            <td><code>grid-template-columns</code></td>
+            <td>Колонки сетки</td>
+            <td><code>repeat(auto-fit, minmax(240px, 1fr))</code></td>
+          </tr>
+          <tr>
+            <td><code>gap</code></td>
+            <td>Расстояние между элементами</td>
+            <td><code>gap: 16px</code></td>
+          </tr>
+          <tr>
+            <td><code>color</code></td>
+            <td>Цвет текста</td>
+            <td><code>color: var(--ink)</code></td>
+          </tr>
+          <tr>
+            <td><code>background</code></td>
+            <td>Фон</td>
+            <td><code>background: var(--paper)</code></td>
+          </tr>
+          <tr>
+            <td><code>border</code></td>
+            <td>Рамка</td>
+            <td><code>border: 1px solid var(--line)</code></td>
+          </tr>
+          <tr>
+            <td><code>border-radius</code></td>
+            <td>Скругление</td>
+            <td><code>border-radius: 10px</code></td>
+          </tr>
+          <tr>
+            <td><code>padding</code></td>
+            <td>Внутренний отступ</td>
+            <td><code>padding: 16px</code></td>
+          </tr>
+          <tr>
+            <td><code>font-family</code></td>
+            <td>Шрифт</td>
+            <td><code>Golos Text, sans-serif</code></td>
+          </tr>
+          <tr>
+            <td><code>max-width</code></td>
+            <td>Ограничение ширины</td>
+            <td><code>max-width: 1000px</code></td>
+          </tr>
+          <tr>
+            <td><code>overflow-x</code></td>
+            <td>Прокрутка таблиц</td>
+            <td><code>overflow-x: auto</code></td>
+          </tr>
+          <tr>
+            <td><code>position</code></td>
+            <td>Закреплённая шапка</td>
+            <td><code>position: sticky</code></td>
+          </tr>
+        </table>
+      </div>
+    </main>
+    <footer>
+      <p>Садовский Владислав, группа WD-135</p>
+      <p>2026. Учебный проект.</p>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
+</html>

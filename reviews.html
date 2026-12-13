@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Отзывы | Портфолио Садовского Владислава</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600&family=Unbounded:wght@600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="site-title" href="index.html">Портфолио WD-135</a>
+      <nav>
+        <a href="index.html">Главная</a>
+        <a href="works.html">Учебные работы</a>
+        <a href="projects.html">Blender и Figma</a>
+        <a href="ux.html">UX/UI</a>
+        <a href="tech.html">HTML и CSS</a>
+        <a href="reviews.html" aria-current="page">Отзывы</a>
+      </nav>
+      <button id="theme" type="button">Сменить тему</button>
+    </header>
+    <main>
+      <h1>Отзывы и вопросы</h1>
+      <form id="form">
+        <label>
+          Имя *
+          <input name="name" required minlength="2" maxlength="50" />
+        </label>
+        <label>
+          Email
+          <input name="email" type="email" maxlength="80" />
+        </label>
+        <label>
+          Тема *
+          <select name="topic" required>
+            <option value="">Выберите</option>
+            <option>Учебные работы</option>
+            <option>Дизайн сайта</option>
+            <option>Вопрос автору</option>
+          </select>
+        </label>
+        <label>
+          Оценка *
+          <input name="rating" type="number" min="1" max="5" required />
+        </label>
+        <label>
+          Сообщение *
+          <textarea name="message" required minlength="5" maxlength="500"></textarea>
+        </label>
+        <p>Email виден только автору сайта.</p>
+        <button class="btn">Отправить отзыв</button>
+        <p id="status" role="status"></p>
+      </form>
+      <h2>Что пишут</h2>
+      <div class="tools">
+        <input id="q" type="search" placeholder="Поиск" aria-label="Поиск" />
+        <select id="filter" aria-label="Тема">
+          <option value="">Все темы</option>
+          <option>Учебные работы</option>
+          <option>Дизайн сайта</option>
+          <option>Вопрос автору</option>
+        </select>
+        <select id="sort" aria-label="Порядок">
+          <option value="new">Сначала новые</option>
+          <option value="old">Сначала старые</option>
+          <option value="top">По оценке</option>
+        </select>
+        <button id="reload" type="button">Обновить</button>
+      </div>
+      <p id="stats" role="status"></p>
+      <div id="list" class="grid"></div>
+    </main>
+    <footer>
+      <p>Садовский Владислав, группа WD-135</p>
+      <p>2026. Учебный проект.</p>
+    </footer>
+    <script src="js/main.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/db.js"></script>
+    <script src="js/reviews.js"></script>
+  </body>
+</html>

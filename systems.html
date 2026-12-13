@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Операционные системы | Портфолио Садовского Владислава</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600&family=Unbounded:wght@600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="site-title" href="index.html">Портфолио WD-135</a>
+      <nav>
+        <a href="index.html">Главная</a>
+        <a href="works.html" aria-current="page">Учебные работы</a>
+        <a href="projects.html">Blender и Figma</a>
+        <a href="ux.html">UX/UI</a>
+        <a href="tech.html">HTML и CSS</a>
+        <a href="reviews.html">Отзывы</a>
+      </nav>
+      <button id="theme" type="button">Сменить тему</button>
+    </header>
+    <main>
+      <nav class="tabs">
+        <a href="safety.html">Охрана труда и безопасность</a>
+        <a href="hardware.html">Компьютер и периферия</a>
+        <a href="systems.html" aria-current="page">Операционные системы</a>
+        <a href="software.html">Прикладные программы</a>
+        <a href="security.html">Информационная безопасность</a>
+      </nav>
+      <h1>Операционные системы</h1>
+      <p>Какие бывают системы и как их устанавливать.</p>
+      <div class="tools">
+        <input id="search" type="search" placeholder="Найти работу" aria-label="Найти работу" />
+        <button id="all" type="button">Раскрыть все</button>
+        <span id="count"></span>
+      </div>
+      <details class="work" open>
+        <summary>Сравнение Windows, Linux и macOS</summary>
+
+        <div class="table-wrap">
+          <table class="data">
+            <tr>
+              <th>Категория</th>
+              <th>Windows</th>
+              <th>Linux</th>
+              <th>MacOS</th>
+            </tr>
+            <tr>
+              <td>Разработчик</td>
+              <td>Microsoft</td>
+              <td>Сообщество разработчиков</td>
+              <td>Apple</td>
+            </tr>
+            <tr>
+              <td>Стоимость</td>
+              <td>Платная лицензия</td>
+              <td>Бесплатный</td>
+              <td>Входит в стоимость компьютеров от Apple</td>
+            </tr>
+            <tr>
+              <td>Интерфейс</td>
+              <td>Современный простой интерфейс</td>
+              <td>Зависит от скачанной версии, можно полностью кастомизировать</td>
+              <td>Современный простой интерфейс</td>
+            </tr>
+            <tr>
+              <td>Безопасность</td>
+              <td>Имеет встроенную защиту Windows Defender и регулярные обновления</td>
+              <td>Отличается высокой безопасностью, имеет открытый код</td>
+              <td>Имеет встроенные средства защиты и регулярные обновления</td>
+            </tr>
+            <tr>
+              <td>Преимущества</td>
+              <td>Прост в использовании, подходит вообще всем</td>
+              <td>Бесплатность, стабильность, гибкая настройка</td>
+              <td>Стабильная работа, удобный интерфейс, хорошая оптимизация</td>
+            </tr>
+            <tr>
+              <td>Недостатки</td>
+              <td>Требует покупки лицензии</td>
+              <td>Некоторые действия требуют специальных знаний</td>
+              <td>Ограниченные возможности выбора оборудования</td>
+            </tr>
+          </table>
+        </div>
+      </details>
+      <details class="work">
+        <summary>Функции операционных систем</summary>
+
+        <div class="scheme">
+          <div class="box top">операционная система</div>
+          <div class="arrow"></div>
+          <div class="grid2">
+            <div class="box">Управление процессами</div>
+            <div class="box">Управление памятью</div>
+            <div class="box">Работа с файлами</div>
+            <div class="box">Управление устройствами</div>
+            <div class="box">Обеспечение безопасности</div>
+            <div class="box">Интерфейс пользователя</div>
+            <div class="box">Сетевые функции</div>
+            <div class="box">Обработка ошибок</div>
+          </div>
+        </div>
+      </details>
+      <details class="work">
+        <summary>Системные требования</summary>
+
+        <div class="table-wrap">
+          <table class="data">
+            <tr>
+              <th>Категория</th>
+              <th>Windows 11</th>
+              <th>Linux (Ubuntu 24.04)</th>
+              <th>MacOS</th>
+            </tr>
+            <tr>
+              <td>Процессор</td>
+              <td>64-разрядный, от 1 ГГц, не менее 2 ядер</td>
+              <td>Двухъядерный, от 2 ГГц</td>
+              <td>Процессор, поддерживаемый выбранной версией</td>
+            </tr>
+            <tr>
+              <td>Оперативная память</td>
+              <td colspan="2">От 4 ГБ</td>
+              <td>Зависит от модели и версии</td>
+            </tr>
+            <tr>
+              <td>Место на диске</td>
+              <td>От 64 ГБ</td>
+              <td>От 25 ГБ</td>
+              <td>Зависит от модели и версии</td>
+            </tr>
+            <tr>
+              <td>Видеокарта</td>
+              <td>Поддержка DirectX 12 и драйвера WDDM 2.0</td>
+              <td>Поддержка графического режима с разрешением от 1024 × 768</td>
+              <td>Совместимая с компьютером Mac графическая система</td>
+            </tr>
+            <tr>
+              <td>Доп. требования</td>
+              <td>TPM 2.0, UEFI и поддержка Secure Boot</td>
+              <td>USB-накопитель или DVD для установки</td>
+              <td>Совместимая модель компьютера Apple</td>
+            </tr>
+          </table>
+        </div>
+      </details>
+      <details class="work">
+        <summary>Подготовка компьютера к установке</summary>
+
+        <ol>
+          <li>Убедиться в том, что компьютер подходит под требования и все оборудование исправно</li>
+          <li>Сохранить важные данные</li>
+          <li>Подготовить установочный носитель</li>
+          <li>Проверить настройки BIOS/UEFI</li>
+          <li>Подключить необходимые устройства</li>
+        </ol>
+      </details>
+      <details class="work">
+        <summary>Способы установки ОС</summary>
+
+        <div class="table-wrap">
+          <table class="data">
+            <tr>
+              <th>Способ установки</th>
+              <th>Описание</th>
+              <th>Преимущества</th>
+              <th>Недостатки</th>
+            </tr>
+            <tr>
+              <td>С USB-флешки</td>
+              <td>Установка системы с помощью загрузочной флешки</td>
+              <td>Быстрый и удобный</td>
+              <td>Необходимо заранее подготовить флешку</td>
+            </tr>
+            <tr>
+              <td>С DVD-диска</td>
+              <td>Установка выполняется с помощью диска</td>
+              <td>Не требует подключения к интернету</td>
+              <td>Нужен DVD-привод, обычно установка идёт медленнее</td>
+            </tr>
+            <tr>
+              <td>Через интернет</td>
+              <td>Файлы загружаются из интернета</td>
+              <td>Можно получить актуальную версию и необходимые обновления</td>
+              <td>Требуется стабильное соединение</td>
+            </tr>
+          </table>
+        </div>
+      </details>
+      <details class="work">
+        <summary>Создание загрузочной флешки</summary>
+
+        <h4>Необходимо:</h4>
+        <ul>
+          <li>USB-флешка объёмом от 8 ГБ</li>
+          <li>Компьютер с доступом к интернету</li>
+          <li>Образ операционной системы</li>
+          <li>Программа для записи образа на флешку</li>
+        </ul>
+        <h4>Порядок выполнения:</h4>
+        <ol>
+          <li>Подключить USB-накопитель к компьютеру</li>
+          <li>Скачать образ ОС на компьютер</li>
+          <li>Открыть программу и выбрать подключённую USB-флешку в списке устройств</li>
+          <li>Нажать кнопку выбора образа и указать скачанный ISO-файл</li>
+          <li>Настроить параметры в соответствии с требованиями компьютера</li>
+          <li>Начать запись</li>
+          <li>Проверить результат и извлечь флешку</li>
+        </ol>
+      </details>
+      <details class="work">
+        <summary>Настройки BIOS и UEFI</summary>
+
+        <div class="table-wrap">
+          <table class="data">
+            <tr>
+              <th>Параметр</th>
+              <th>Назначение</th>
+            </tr>
+            <tr>
+              <td>Boot Priority</td>
+              <td>Выбор устройства для загрузки компьютера</td>
+            </tr>
+            <tr>
+              <td>Boot Mode</td>
+              <td>Выбор режима загрузки</td>
+            </tr>
+            <tr>
+              <td>Secure Boot</td>
+              <td>Защита от запуска неподписанных загрузочных компонентов</td>
+            </tr>
+            <tr>
+              <td>TPM</td>
+              <td>Модуль безопасности, необходимый для установки Windows 11</td>
+            </tr>
+            <tr>
+              <td>SATA Mode</td>
+              <td>Настройка работы диска</td>
+            </tr>
+          </table>
+        </div>
+      </details>
+      <details class="work">
+        <summary>Разметка накопителя</summary>
+
+        <div class="scheme">
+          <div class="box top">СИСТЕМНЫЙ НАКОПИТЕЛЬ</div>
+          <div class="stem"></div>
+          <div class="bar"></div>
+          <div class="grid3">
+            <div class="branch">
+              <div class="arrow"></div>
+              <div class="box">
+                <strong>EFI</strong>
+                Загрузка ОС
+              </div>
+            </div>
+            <div class="branch">
+              <div class="arrow"></div>
+              <div class="box">
+                <strong>Диск C</strong>
+                Система и программы
+              </div>
+            </div>
+            <div class="branch">
+              <div class="arrow"></div>
+              <div class="box">
+                <strong>Диск D</strong>
+                Личные файлы
+              </div>
+            </div>
+          </div>
+          <div class="grid3">
+            <div></div>
+            <div class="branch">
+              <div class="arrow"></div>
+              <div class="box">
+                <strong>Recovery</strong>
+                Восстановление ОС
+              </div>
+            </div>
+            <div></div>
+          </div>
+        </div>
+      </details>
+      <details class="work">
+        <summary>Файловые системы</summary>
+
+        <div class="table-wrap">
+          <table class="data">
+            <tr>
+              <th>Файловая система</th>
+              <th>Особенности</th>
+              <th>Преимущества</th>
+              <th>Недостатки</th>
+            </tr>
+            <tr>
+              <td>FAT32</td>
+              <td>Старая файловая система, используется на флешках и картах памяти</td>
+              <td>Поддерживается большинством устройств и операционных систем</td>
+              <td>Не поддерживает файлы размером более 4 ГБ</td>
+            </tr>
+            <tr>
+              <td>NTFS</td>
+              <td>Основная файловая система Windows</td>
+              <td>Поддерживает большие файлы</td>
+              <td>Не все устройства поддерживают её</td>
+            </tr>
+            <tr>
+              <td>exFAT</td>
+              <td>Предназначена для флешек и накопителей</td>
+              <td>Поддерживает большие файлы</td>
+              <td>Имеет меньше встроенных средств защиты</td>
+            </tr>
+            <tr>
+              <td>ext4</td>
+              <td>Распространённая файловая система Linux</td>
+              <td>Надёжная, стабильная, хорошо подходит для хранения</td>
+              <td>Не поддерживается Windows без дополнительного ПО</td>
+            </tr>
+            <tr>
+              <td>APFS</td>
+              <td>Файловая система современных устройств Apple</td>
+              <td>Быстрая работа, защита данных и оптимизация для SSD</td>
+              <td>В основном предназначена для устройств Apple</td>
+            </tr>
+          </table>
+        </div>
+      </details>
+      <details class="work">
+        <summary>Порядок установки ОС</summary>
+
+        <ol>
+          <li>Подготовить компьютер</li>
+          <li>Создать и подключить загрузочную флешку</li>
+          <li>Выбрать загрузку с USB-накопителя в BIOS/UEFI</li>
+          <li>Выбрать язык, формат времени и раскладку клавиатуры, после чего начать установку</li>
+          <li>Выбрать подходящий вариант установки Windows</li>
+          <li>Указать накопитель или раздел, куда будет установлена система</li>
+          <li>Дождаться окончания загрузки</li>
+          <li>Выполнить первоначальную настройку, установить драйвера</li>
+        </ol>
+      </details>
+      <details class="work">
+        <summary>Ubuntu и Linux Mint</summary>
+
+        <div class="table-wrap">
+          <table class="data">
+            <tr>
+              <th>Категория</th>
+              <th>Ubuntu</th>
+              <th>Linux Mint</th>
+            </tr>
+            <tr>
+              <td>Разработчик</td>
+              <td>Компания Canonical</td>
+              <td>Сообщество Linux Mint</td>
+            </tr>
+            <tr>
+              <td>Интерфейс</td>
+              <td>Современный, простой и удобный</td>
+              <td>Привычный интерфейс, похожий на Windows</td>
+            </tr>
+            <tr>
+              <td>Производительность</td>
+              <td>Требует больше ресурсов</td>
+              <td>Обычно менее требовательна к ресурсам</td>
+            </tr>
+            <tr>
+              <td>Безопасность</td>
+              <td>Регулярные обновления, защита пользователей и системы</td>
+              <td>Регулярные обновления и встроенные средства защиты</td>
+            </tr>
+            <tr>
+              <td>Применение</td>
+              <td>Домашние компьютеры, обучение</td>
+              <td>Домашние компьютеры, обучение</td>
+            </tr>
+          </table>
+        </div>
+      </details>
+      <details class="work">
+        <summary>Первоначальная настройка</summary>
+
+        <ol>
+          <li>Установить нужный язык интерфейса</li>
+          <li>Проверить правильность даты, времени и часового пояса</li>
+          <li>Подключить компьютер к интернету</li>
+          <li>Указать имя пользователя и установить пароль</li>
+          <li>Включить защиту системы, проверить настройки конфиденциальности</li>
+          <li>Установить драйвера</li>
+          <li>Установить последние обновления операционной системы</li>
+          <li>Установить необходимые программы</li>
+          <li>Настроить разрешение экрана и удобные параметры интерфейса</li>
+          <li>Убедиться, что все устройства и программы работают правильно</li>
+        </ol>
+      </details>
+      <details class="work">
+        <summary>Учётные записи</summary>
+
+        <ol>
+          <li>Перейти в раздел «Параметры»</li>
+          <li>Открыть раздел «Учётные записи» и перейти к настройкам</li>
+          <li>Добавить пользователя</li>
+          <li>Указать имя пользователя и необходимые сведения для входа</li>
+          <li>Придумать надёжный пароль</li>
+          <li>Установить права администратора или обычного пользователя</li>
+          <li>При необходимости добавить изображение профиля и изменить личные настройки</li>
+          <li>Завершить создание учётной записи</li>
+        </ol>
+      </details>
+      <details class="work">
+        <summary>Назначение драйверов</summary>
+
+        <div class="table-wrap">
+          <table class="data">
+            <tr>
+              <th>Драйвер</th>
+              <th>Назначение</th>
+            </tr>
+            <tr>
+              <td>Драйвер видеокарты</td>
+              <td>Обеспечивает правильное отображение изображения</td>
+            </tr>
+            <tr>
+              <td>Драйвер звуковой карты</td>
+              <td>Отвечает за ввод и вывод звука</td>
+            </tr>
+            <tr>
+              <td>Драйвер сетевого адаптера</td>
+              <td>Обеспечивает подключение к интернету</td>
+            </tr>
+            <tr>
+              <td>Драйвер чипсета</td>
+              <td>Обеспечивает правильную работу основных компонентов материнской платы</td>
+            </tr>
+            <tr>
+              <td>Драйвер USB-контроллера</td>
+              <td>Обеспечивает работу USB-портов и подключённых устройств</td>
+            </tr>
+            <tr>
+              <td>Драйвер Bluetooth</td>
+              <td>Позволяет подключать беспроводные устройства</td>
+            </tr>
+            <tr>
+              <td>Драйвер принтера и сканера</td>
+              <td>Обеспечивает работу принтера, сканера и МФУ</td>
+            </tr>
+          </table>
+        </div>
+      </details>
+      <details class="work">
+        <summary>Windows в Oracle VirtualBox</summary>
+
+        <h4>Установка Windows на виртуальной машине Oracle VirtualBox</h4>
+        <ol>
+          <li>
+            Найти официальный сайт
+            <div class="center">
+              <img alt="Oracle VirtualBox" loading="lazy" src="images/VirtualBox1.png" />
+            </div>
+          </li>
+          <li>
+            Нажать кнопку «Download»
+            <div class="center">
+              <img alt="VirtualBox" loading="lazy" src="images/VirtualBox2.png" />
+            </div>
+          </li>
+          <li>
+            Скачать нужную вам платформу и открыть установщик
+            <div class="center">
+              <img alt="Выбор платформы и запуск установщика" loading="lazy" src="images/VirtualBox3.png" />
+            </div>
+          </li>
+          <li>В открывшемся окне согласиться с лицензионными требованиями</li>
+          <li>
+            После выбрать путь установки
+            <div class="center">
+              <img alt="Выбор пути установки VirtualBox" loading="lazy" src="images/VirtualBox4.png" />
+            </div>
+          </li>
+          <li>Начать установку</li>
+          <li>
+            После скачивания открыть приложение и нажать на кнопку «New»
+            <div class="center">
+              <img alt="Кнопка New в окне VirtualBox" loading="lazy" src="images/VirtualBox5.png" />
+            </div>
+          </li>
+          <li>
+            В открытом окне:
+            <ul>
+              <li>дать название виртуальной машине (VM name)</li>
+              <li>выбрать папку, в которой она будет находиться (VM Folder)</li>
+              <li>выбрать скачанную вами операционную систему (ISO Image)</li>
+            </ul>
+          </li>
+        </ol>
+      </details>
+      <p id="none" hidden>Ничего не найдено. Измените запрос.</p>
+    </main>
+    <footer>
+      <p>Садовский Владислав, группа WD-135</p>
+      <p>2026. Учебный проект.</p>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
+</html>

@@ -7,7 +7,6 @@ async function api(path, { method = "GET", body, token } = {}) {
   if (!res.ok) throw new Error("Ошибка базы данных: " + res.status);
   return text ? JSON.parse(text) : null;
 }
-// Проверенные данные формы; пустые строки из пробелов не проходят
 function readForm(form) {
   const d = Object.fromEntries(new FormData(form));
   for (const k in d) d[k] = d[k].trim();
@@ -17,7 +16,6 @@ function readForm(form) {
   d.email = d.email || null;
   return d;
 }
-// textContent защищает от вставки чужого HTML
 function card(r) {
   const a = document.createElement("article");
   a.className = "card";

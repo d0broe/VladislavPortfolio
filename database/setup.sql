@@ -23,5 +23,3 @@ insert into public.reviews(name,topic,rating,message) values
 ('Тест 3','Вопрос автору',5,'Тестовая запись: какие программы вы используете?'),
 ('Тест 4','Учебные работы',4,'Тестовая запись: полезный раздел о безопасности.'),
 ('Тест 5','Дизайн сайта',3,'Тестовая запись: проверить вид на телефоне.');
--- После создания пользователя в Authentication > Users выполните отдельно:
--- insert into public.admins select id from auth.users where email='ВАШ_EMAIL';

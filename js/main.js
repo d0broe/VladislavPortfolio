@@ -1,4 +1,3 @@
-// Тема сохраняется в браузере и передаётся в ссылках между страницами
 const root = document.documentElement;
 
 function getSavedTheme() {
@@ -16,7 +15,6 @@ function setTheme(theme) {
   try {
     localStorage.setItem("theme", theme);
   } catch (error) {
-    // хранилище недоступно: тема всё равно передастся в ссылке
   }
   document.querySelectorAll('a[href*=".html"]').forEach((link) => {
     const page = link.getAttribute("href").split("?")[0];
@@ -25,7 +23,6 @@ function setTheme(theme) {
   try {
     history.replaceState(null, "", "?theme=" + theme);
   } catch (error) {
-    // некоторые браузеры запрещают это для локальных файлов
   }
 }
 
@@ -55,17 +52,23 @@ if (search) {
   };
 }
 const box = document.createElement("dialog");
+box.className = "lightbox";
 box.innerHTML = '<img alt=""><form method="dialog"><button>Закрыть</button></form>';
 document.body.append(box);
-document.querySelectorAll(".work img").forEach(
-  (i) =>
-    (i.onclick = () => {
-      box.querySelector("img").src = i.src;
-      box.showModal();
-    }),
-);
 
-// Кнопка показывает и скрывает этапы создания работы
+document.querySelectorAll(".work img, .shot img").forEach((image) => {
+  image.addEventListener("click", () => {
+    const big = box.querySelector("img");
+    big.src = image.currentSrc || image.src;
+    big.alt = image.alt;
+    box.showModal();
+  });
+});
+
+box.addEventListener("click", (event) => {
+  if (event.target === box || event.target.tagName === "IMG") box.close();
+});
+
 const stepsButton = document.getElementById("toggle-steps");
 if (stepsButton) {
   stepsButton.onclick = () => {
